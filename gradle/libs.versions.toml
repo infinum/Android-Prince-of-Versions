@@ -12,16 +12,16 @@ appcompat = "1.8.0"
 spotbugs = "4.10.5"
 kotlin = "2.4.21"
 junit = "4.13.2"
-mockito = "5.24.0"
+mockito = "5.25.0"
 mockwebserver = "5.5.1"
 assertj = "3.27.7"
 json = "20251224"
 playAppUpdate = "2.1.0"
 
 # Plugin versions
-agp = "9.5.1"
-spotbugsPlugin = "6.5.13"
-checkstyle = "14.4.0"
+agp = "9.5.3"
+spotbugsPlugin = "6.5.15"
+checkstyle = "14.5.0"
 
 [libraries]
 # Main dependencies
