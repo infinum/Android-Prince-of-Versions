@@ -21,7 +21,7 @@ playAppUpdate = "2.1.0"
 # Plugin versions
 agp = "9.5.3"
 spotbugsPlugin = "6.5.15"
-checkstyle = "14.5.0"
+checkstyle = "14.6.0"
 
 [libraries]
 # Main dependencies
